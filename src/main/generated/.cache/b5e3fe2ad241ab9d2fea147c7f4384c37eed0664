@@ -1,0 +1,8 @@
+// 1.21.11	-999999999-01-01T00:00:00	Loyalist Mod/Tags for minecraft:item
+b82a5b2eb21a27e4b78e081d60fd4d17e148b013 data/loyalist_mod/tags/item/monulite_repair_items.json
+e358d082d561be1a8e1b6718f38002adcd7fce1b data/minecraft/tags/item/axes.json
+9f539c57cda90caa17ccf671e69448b31c8d4341 data/minecraft/tags/item/hoes.json
+1aafc73eb0d49f604b1bfdddee9f5153851fc82d data/minecraft/tags/item/pickaxes.json
+4ac0414b917f0bca71058adb21fb759d976143bb data/minecraft/tags/item/shovels.json
+700d336098e275d7dc84176c313611b64b361f66 data/minecraft/tags/item/spears.json
+60b1730e1955f50cb1b61f9eed0dfd835fec990a data/minecraft/tags/item/swords.json

@@ -1,0 +1,4 @@
+// 1.21.11	-999999999-01-01T00:00:00	Loyalist Mod/Tags for minecraft:block
+80341664052ceee982535d590c08e81ee4723f68 data/minecraft/tags/block/mineable/pickaxe.json
+80341664052ceee982535d590c08e81ee4723f68 data/minecraft/tags/block/needs_diamond_tool.json
+6967b4b6c923f67c472d40fefd6dda8f63c94fcc data/minecraft/tags/block/needs_stone_tool.json
