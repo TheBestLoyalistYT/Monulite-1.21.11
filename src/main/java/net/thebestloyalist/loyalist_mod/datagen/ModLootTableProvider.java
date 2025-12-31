@@ -30,6 +30,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
             addDrop(ModBlocks.MONULITE_ORE, multipleOreDrops(ModBlocks.MONULITE_ORE, ModItems.RAW_MONULITE,1,1));
             addDrop(ModBlocks.DEEPSLATE_MONULITE_ORE, multipleOreDrops(ModBlocks.DEEPSLATE_MONULITE_ORE, ModItems.RAW_MONULITE, 1, 1));
 
+            addDrop(ModBlocks.ACROTE_ORE, multipleOreDrops(ModBlocks.ACROTE_ORE,ModItems.RAW_ACROTE,1,1));
         }
 
     public LootTable.Builder multipleOreDrops(Block drop, Item item, float minDrops, float maxDrops) {

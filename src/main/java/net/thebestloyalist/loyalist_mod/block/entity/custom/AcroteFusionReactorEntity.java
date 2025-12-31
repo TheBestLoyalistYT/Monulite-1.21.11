@@ -86,7 +86,7 @@ public class AcroteFusionReactorEntity extends BlockEntity implements ExtendedSc
 
     @Override
     public Text getDisplayName() {
-        return Text.translatable("block.tutorialmod.growth_chamber");
+        return Text.translatable("block.loyalist_mod.acrotefusionreactor");
     }
 
     @Nullable
@@ -105,15 +105,15 @@ public class AcroteFusionReactorEntity extends BlockEntity implements ExtendedSc
     protected void writeData(WriteView view) {
         super.writeData(view);
         Inventories.writeData(view, inventory);
-        view.putInt("growth_chamber.progress", progress);
-        view.putInt("growth_chamber.max_progress", maxProgress);
+        view.putInt("acrotefusionreactor.progress", progress);
+        view.putInt("acrotefusionreactor.max_progress", maxProgress);
     }
 
     @Override
     protected void readData(ReadView view) {
         Inventories.readData(view, inventory);
-        progress = view.getInt("growth_chamber.progress", 0);
-        maxProgress = view.getInt("growth_chamber.max_progress", 0);
+        progress = view.getInt("acrotefusionreactor.progress", 0);
+        maxProgress = view.getInt("acrotefusionreactor.max_progress", 0);
         super.readData(view);
     }
 
@@ -133,13 +133,12 @@ public class AcroteFusionReactorEntity extends BlockEntity implements ExtendedSc
 
     private void resetProgress() {
         this.progress = 0;
-        this.maxProgress = 72;
+        this.maxProgress = 144;
     }
 
     private void craftItem() {
-        Optional<RecipeEntry<AcroteFusionReactorRecipe>> recipe = getCurrentRecipe();
+        ItemStack output = new ItemStack(ModItems.ACROTE_COIN, 2);
 
-        ItemStack output = recipe.get().value().output();
         this.removeStack(INPUT_SLOT, 1);
         this.setStack(OUTPUT_SLOT, new ItemStack(output.getItem(),
                 this.getStack(OUTPUT_SLOT).getCount() + output.getCount()));
@@ -154,18 +153,11 @@ public class AcroteFusionReactorEntity extends BlockEntity implements ExtendedSc
     }
 
     private boolean hasRecipe() {
-        Optional<RecipeEntry<AcroteFusionReactorRecipe>> recipe = getCurrentRecipe();
-        if(recipe.isEmpty()) {
-            return false;
-        }
+        Item input = ModItems.ACROTE_OOZ;
+        ItemStack output = new ItemStack(ModItems.ACROTE_COIN, 2);
 
-        ItemStack output = recipe.get().value().output();
-        return canInsertAmountIntoOutputSlot(output.getCount()) && canInsertItemIntoOutputSlot(output);
-    }
-
-    private Optional<RecipeEntry<AcroteFusionReactorRecipe>> getCurrentRecipe() {
-        return ((ServerWorld) this.getWorld()).getRecipeManager()
-                .getFirstMatch(ModRecipes.GROWTH_CHAMBER_TYPE, new AcroteFusionReactorRecipeInput(inventory.get(INPUT_SLOT)), this.getWorld());
+        return this.getStack(INPUT_SLOT).isOf(input) &&
+                canInsertAmountIntoOutputSlot(output.getCount()) && canInsertItemIntoOutputSlot(output);
     }
 
     private boolean canInsertItemIntoOutputSlot(ItemStack output) {

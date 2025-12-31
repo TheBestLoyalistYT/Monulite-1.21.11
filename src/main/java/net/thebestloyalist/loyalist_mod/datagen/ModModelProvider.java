@@ -30,14 +30,14 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
 
-        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DEEPSLATE_MONULITE_ORE);
+        blockStateModelGenerator.registerSingleton(ModBlocks.DEEPSLATE_MONULITE_ORE, TexturedModel.CUBE_COLUMN);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.MONULITE_ORE);
 
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACROTE_ORE);
 
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.MONULITE_BLOCK);
 
-        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACROTE_FUSION_REACTOR);
+        blockStateModelGenerator.registerSingleton(ModBlocks.ACROTE_FUSION_REACTOR, TexturedModel.CUBE_COLUMN);
 
     }
 
@@ -50,6 +50,7 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.MONULITE_COIN_STACK, Models.GENERATED);
         itemModelGenerator.register(ModItems.ACROTE_COIN, Models.GENERATED);
         itemModelGenerator.register(ModItems.RAW_MONULITE, Models.GENERATED);
+        itemModelGenerator.register(ModItems.RAW_ACROTE, Models.GENERATED);
         itemModelGenerator.register(ModItems.MONULITE_OOZ, Models.GENERATED);
         itemModelGenerator.register(ModItems.ACROTE_OOZ, Models.GENERATED);
 

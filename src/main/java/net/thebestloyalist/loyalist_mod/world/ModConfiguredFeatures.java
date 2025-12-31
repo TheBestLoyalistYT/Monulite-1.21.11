@@ -16,6 +16,7 @@ import java.util.List;
 
 public class ModConfiguredFeatures {
     public static final RegistryKey<ConfiguredFeature<?, ?>> DEEPSLATE_MONULITE_ORE_BLOCK_KEY = registerKey("deepslate_monulite_ore_block");
+    public static final RegistryKey<ConfiguredFeature<?, ?>> ACROTE_ORE_BLOCK_KEY = registerKey("acrote_ore_block_key");
 
     public static void bootstrap(Registerable<ConfiguredFeature<?, ?>> context) {
         RuleTest stoneReplaceables = new TagMatchRuleTest(BlockTags.STONE_ORE_REPLACEABLES);
@@ -23,10 +24,14 @@ public class ModConfiguredFeatures {
 
         List<OreFeatureConfig.Target> overworldMonuliteOres = List.of(
                 OreFeatureConfig.createTarget(stoneReplaceables, ModBlocks.MONULITE_ORE.getDefaultState()),
-                OreFeatureConfig.createTarget(deepslateReplaceables, ModBlocks.DEEPSLATE_MONULITE_ORE.getDefaultState())
-                );
+                OreFeatureConfig.createTarget(deepslateReplaceables, ModBlocks.DEEPSLATE_MONULITE_ORE.getDefaultState()));
+
+        List<OreFeatureConfig.Target> overworldAcroteOres = List.of(
+                OreFeatureConfig.createTarget(stoneReplaceables, ModBlocks.ACROTE_ORE.getDefaultState())
+        );
 
         register(context, DEEPSLATE_MONULITE_ORE_BLOCK_KEY, Feature.ORE, new OreFeatureConfig(overworldMonuliteOres, 3));
+        register(context, ACROTE_ORE_BLOCK_KEY, Feature.ORE, new OreFeatureConfig(overworldAcroteOres, 9));
     }
 
 

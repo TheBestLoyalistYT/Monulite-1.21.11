@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube_column",
   "textures": {
-    "all": "loyalist_mod:block/deepslate_monulite_ore_block"
+    "end": "loyalist_mod:block/deepslate_monulite_ore_block_top",
+    "side": "loyalist_mod:block/deepslate_monulite_ore_block_side"
   }
 }

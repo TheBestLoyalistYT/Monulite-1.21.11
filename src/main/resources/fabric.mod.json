@@ -18,6 +18,9 @@
 		"main": [
 			"net.thebestloyalist.loyalist_mod.LoyalistMod"
 		],
+		"client": [
+			"net.thebestloyalist.loyalist_mod.LoyalistModClient"
+		],
 		"fabric-datagen": [
 			"net.thebestloyalist.loyalist_mod.LoyalistModDataGenerator"
 		]

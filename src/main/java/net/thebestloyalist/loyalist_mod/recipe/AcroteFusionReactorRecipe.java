@@ -37,12 +37,12 @@ public record AcroteFusionReactorRecipe(Ingredient inputItem, ItemStack output) 
 
     @Override
     public RecipeSerializer<? extends Recipe<AcroteFusionReactorRecipeInput>> getSerializer() {
-        return ModRecipes.GROWTH_CHAMBER_SERIALIZER;
+        return ModRecipes.ACROTE_FUSION_REACTOR_RECIPE_RECIPE_SERIALIZER;
     }
 
     @Override
     public RecipeType<? extends Recipe<AcroteFusionReactorRecipeInput>> getType() {
-        return ModRecipes.GROWTH_CHAMBER_TYPE;
+        return ModRecipes.ACROTE_FUSION_REACTOR_RECIPE_RECIPE_TYPE;
     }
 
     @Override

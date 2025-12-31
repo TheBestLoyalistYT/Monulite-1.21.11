@@ -28,8 +28,11 @@ public class ModRecipeProvider extends FabricRecipeProvider {
             public void generate() {
                 List<ItemConvertible> MONULITE_SMELTABLES = List.of(ModItems.RAW_MONULITE, ModBlocks.MONULITE_ORE,
                         ModBlocks.DEEPSLATE_MONULITE_ORE);
+                List<ItemConvertible> ACROTE_SMELTABLES = List.of(ModItems.RAW_ACROTE);
 
-                offerBlasting(MONULITE_SMELTABLES, RecipeCategory.MISC, ModItems.MONULITE_INGOT, 0.5f, 300, "monulite_ingot");
+                offerBlasting(MONULITE_SMELTABLES, RecipeCategory.MISC, ModItems.MONULITE_INGOT, 0.8f, 300, "monulite_ingot");
+                offerSmelting(ACROTE_SMELTABLES, RecipeCategory.MISC, ModItems.ACROTE_OOZ, 0.3f, 200, "acrote_ooz");
+                offerBlasting(ACROTE_SMELTABLES, RecipeCategory.MISC, ModItems.ACROTE_OOZ, 0.5f, 150, "acrote_ooz");
 
             }
         };

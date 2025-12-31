@@ -10,7 +10,7 @@ import net.thebestloyalist.loyalist_mod.LoyalistMod;
 
 public class AcroteFusionReactorScreen extends HandledScreen<AcroteFusionReactorScreenHandler> {
     private static final Identifier GUI_TEXTURE =
-            Identifier.of(LoyalistMod.MOD_ID, "textures/gui/growth_chamber/growth_chamber_gui.png");
+            Identifier.of(LoyalistMod.MOD_ID, "textures/gui/acrotereactor/acrotereactor_gui.png");
     private static final Identifier ARROW_TEXTURE =
             Identifier.of(LoyalistMod.MOD_ID, "textures/gui/arrow_progress.png");
 

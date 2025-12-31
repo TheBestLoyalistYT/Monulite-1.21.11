@@ -19,7 +19,6 @@ public class ModItems {
     public static final Item RAW_MONULITE = registerItem("raw_monulite", Item::new);
     public static final Item MONULITE_INGOT = registerItem("monulite_ingot", Item::new);
     public static final Item RAW_ACROTE = registerItem("raw_acrote", Item::new);
-    public static final Item ACROTE_INGOT = registerItem("acrote_ingot", Item::new);
     public static final Item MONULITE_OOZ = registerItem("monulite_ooz", Item::new);
     public static final Item MONULITE_COIN = registerItem("monulite_coin", Item::new);
     public static final Item MONULITE_COIN_STACK = registerItem("monulite_coin_stack", Item::new);
@@ -46,6 +45,7 @@ public class ModItems {
                     0.7F, 7, 4, 8,
                     2, 9, 2).rarity(Rarity.EPIC)));
 
+
     public static final Item MONULITE_HELMET = registerItem("monulite_helmet",
             settings -> new Item(settings.armor(ModArmorMaterials.INSTANCE, EquipmentType.HELMET)));
 
@@ -58,6 +58,7 @@ public class ModItems {
     public static final Item MONULITE_BOOTS = registerItem("monulite_boots",
             setting -> new Item(setting.armor(ModArmorMaterials.INSTANCE, EquipmentType.BOOTS)));
 
+    //thanks bonnie for textures for all of the monulite armor
 
     private static Item registerItem(String name, Function<Item.Settings, Item> function) {
         return Registry.register(Registries.ITEM, Identifier.of(LoyalistMod.MOD_ID, name),
@@ -70,7 +71,6 @@ public class ModItems {
             fabricItemGroupEntries.add(RAW_MONULITE);
             fabricItemGroupEntries.add(MONULITE_INGOT);
             fabricItemGroupEntries.add(RAW_ACROTE);
-            fabricItemGroupEntries.add(ACROTE_INGOT);
             fabricItemGroupEntries.add(MONULITE_OOZ);
             fabricItemGroupEntries.add(ACROTE_OOZ);
             fabricItemGroupEntries.add(COIN_MOLD);
